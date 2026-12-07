@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.svg" alt="Nathan T. Chisiri — Business & Technical Analyst, Systems Developer" width="100%" />
+</p>
+
 # Hi, I'm Nathan Chisiri 👋
 
 **Business & Technical Analyst | Systems Developer**
