@@ -23,13 +23,6 @@ I connect business needs with working software. I gather and analyse requirement
   <img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,php,react,js,mysql&theme=dark" alt="Tech stack icons" />
 </p>
 
-### 📊 GitHub stats
-
-<p align="left">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=NateCode3&show_icons=true&theme=github_dark&hide_border=true" alt="Nathan's GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NateCode3&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
-</p>
-
 ### 🤝 Let's connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Nathan%20T.%20Chisiri-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nathan-t-chisiri-710ab8265/)
